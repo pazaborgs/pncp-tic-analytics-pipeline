@@ -1,6 +1,6 @@
 # Capítulo Extra e Evolução Futura (Pós-V1)
 
-A **V1 deste projeto está concluída de ponta a ponta** (Ingestão $\rightarrow$ Bronze Parquet $\rightarrow$ Classificação IA validada $\rightarrow$ BigQuery + Terraform $\rightarrow$ dbt Silver/Gold com 22 testes $\rightarrow$ 14 Análises SQL $\rightarrow$ Insights $\rightarrow$ Dashboard Power BI `.pbip`).
+A **V1 deste projeto está concluída de ponta a ponta** (Ingestão → Bronze Parquet → Classificação IA validada → BigQuery + Terraform → dbt Silver/Gold com 22 testes → 14 Análises SQL → Insights → Dashboard Power BI `.pbip`).
 
 Como a premissa central da V1 foi operar **100% dentro do Free Tier** sem custos fixos de servidor na nuvem, os itens abaixo foram planejados como **Capítulo Extra** e **Evolução V2** — e a arquitetura atual já foi desenhada para recebê-los sem refatoração pesada.
 
@@ -13,7 +13,7 @@ Hoje o pipeline roda sob demanda via `main.py`, e o `ingest_pncp.py` faz uma ext
 O próximo capítulo técnico consiste em transformar as etapas do `main.py` em **tasks isoladas com retries no Apache Airflow** rodando localmente via **`docker-compose`** (on-demand, evitando custo de hospedagem 24/7 e lidando naturalmente com a expiração do BigQuery Sandbox) e evoluir a ingestão para modo incremental:
 
 ### Estratégia A: Janela Deslizante Fixa (*Sliding Window*)
-Adicionar `lookback_days: 7` (ou `15`) no `config.yaml` para buscar sempre os últimos $X$ dias a partir da data atual.
+Adicionar `lookback_days: 7` (ou `15`) no `config.yaml` para buscar sempre os últimos X dias a partir da data atual.
 - **Prós:** Simples de implementar e tolera quedas temporárias da API do governo graças à sobreposição de dias.
 - **Limitação:** Assume que já existe um backfill histórico prévio no Data Warehouse — se a tabela expirar no BigQuery Sandbox, baixar apenas os últimos 7 dias deixaria o histórico incompleto.
 

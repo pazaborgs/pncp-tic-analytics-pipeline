@@ -2,9 +2,9 @@
 
 Semente aleatória fixa (`random_state=42`) para reprodutibilidade estatística (`src/classification/evaluate_sample.py`).
 
-## Resumo Estatístico da Auditoria Humana ($n = 50$)
+## Resumo Estatístico da Auditoria Humana (n = 50)
 
-| Estrato ($h$) | Total na Base ($N_h$) | Peso no Universo TIC ($W_{\text{tic}}$) | Amostra ($n_h$) | Precisão Binária (`is_tic`) | Precisão de Subcategoria | Divergências Identificadas |
+| Estrato (h) | Total na Base (N_h) | Peso no Universo TIC (W_tic) | Amostra (n_h) | Precisão Binária (`is_tic`) | Precisão de Subcategoria | Divergências Identificadas |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | **Software e Licenciamento** | 44 | 12,5% | 10 | **80%** (8/10) | **80%** (8/10) | Itens **#9** (benefício RH/academia) e **#10** (chamada de enfermagem hospitalar) são `Não-TIC`. |
 | **Redes, Cloud e Segurança** | 67 | 19,0% | 10 | **100%** (10/10) | **90%** (9/10) | Item **#17** (nobreak) é TIC, porém pertence a `Hardware e Equipamentos`. |
@@ -12,10 +12,10 @@ Semente aleatória fixa (`random_state=42`) para reprodutibilidade estatística 
 | **Hardware e Equipamentos** | 190 | 53,8% | 10 | **90%** (9/10) | **90%** (9/10) | Item **#37** (drone para pulverização de larvicida) é `Não-TIC` (vigilância epidemiológica). |
 | **Não-TIC** | 4.835 | — | 10 | **100%** (10/10) | **100%** (10/10) | Nenhuma divergência (0 falsos negativos na amostra). |
 
-### Métricas Consolidadas (Estimador Estratificado Ponderado $\hat{P}_{st} = \sum W_h \hat{p}_h$)
-- **Precisão Positiva Ponderada (`is_tic = True`):** $\mathbf{89,2\%}$ ($\pm 5,97\%$ de erro padrão estratificado) $\rightarrow$ estima-se $\approx 315$ processos estritamente de TIC dentre os 353 sinalizados.
-- **Fidelidade de Subcategoria (dentre os Verdadeiros Positivos):** $\mathbf{97,1\%}$ ($34 / 35$).
-- **Acurácia Global Ponderada ($N = 5.188$):** $\mathbf{99,26\%}$.
+### Métricas Consolidadas (Estimador Estratificado Ponderado)
+- **Precisão Positiva Ponderada (`is_tic = True`):** **89,2%** (±5,97% de erro padrão estratificado) → estima-se ~315 processos estritamente de TIC dentre os 353 sinalizados.
+- **Fidelidade de Subcategoria (dentre os Verdadeiros Positivos):** **97,1%** (34 / 35).
+- **Acurácia Global Ponderada (N = 5.188):** **99,26%**.
 
 ---
 

@@ -65,7 +65,7 @@
 - **3.2 — Ganho de Escala:** Compras de grande porte obtêm maior deságio percentual que compras pequenas/médias nas licitações competitivas de TIC? (`analyses/eixo_3_governanca/escala_porte_vs_desagio.sql`)
 
 ### Features e Regras de Cálculo na Gold
-1. **`orgao_esfera_nome`:** Tradução dos códigos (`'M'` $\rightarrow$ `'Municipal'`, `'E'` $\rightarrow$ `'Estadual'`, `'F'` $\rightarrow$ `'Federal'`).
+1. **`orgao_esfera_nome`:** Tradução dos códigos (`'M'` → `'Municipal'`, `'E'` → `'Estadual'`, `'F'` → `'Federal'`).
 2. **`porte_contratacao` (Faixas pelo `valor_total_estimado`):**
    - `'Pequeno Porte (Até R$ 60 mil)'`
    - `'Médio Porte (R$ 60 mil a R$ 500 mil)'`
