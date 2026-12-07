@@ -3,7 +3,7 @@
   "dataColors": [
     "#1E5098",
     "#C93C37",
-    "#E6D9BF",
+    "#E3B23C",
     "#9DBDEA",
     "#E8A29D",
     "#1D3D63",
@@ -487,7 +487,7 @@
   "tableAccent": "#002147",
   "good": "#1E5098",
   "bad": "#CE261E",
-  "neutral": "#E6D9BF",
+  "neutral": "#E3B23C",
   "textClasses": {
     "title": {
       "fontFace": "Georgia",

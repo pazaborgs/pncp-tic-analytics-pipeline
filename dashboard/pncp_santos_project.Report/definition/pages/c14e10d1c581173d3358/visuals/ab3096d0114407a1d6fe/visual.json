@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ab3096d0114407a1d6fe",
   "position": {
     "x": 20,
@@ -229,7 +229,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E6D9BF'"
+                      "Value": "'#E3B23C'"
                     }
                   }
                 }
@@ -368,5 +368,37 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6d08d5e400ea807b5c15",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fct_contratacoes"
+              }
+            },
+            "Property": "status_processo"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "866686269573f12e0885",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_medidas"
+              }
+            },
+            "Property": "Qtd Processos"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

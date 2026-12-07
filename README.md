@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12%20%28uv%29-1D3D63?style=flat-square)
 ![BigQuery](https://img.shields.io/badge/BigQuery-Sandbox%20Free%20Tier-0F5C6B?style=flat-square)
 ![dbt](https://img.shields.io/badge/dbt-22%20Data%20Tests-C93C37?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power%20BI-Editorial%20%28.pbip%29-E6D9BF?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-Editorial%20%28.pbip%29-E3B23C?style=flat-square)
 
 Pipeline ponta a ponta de **Engenharia de Dados**, **Analytics Engineering** e **Business Intelligence** construído para responder a uma pergunta real de transparência e gestão pública: **como a cidade de Santos/SP compra tecnologia com dinheiro público?**
 
